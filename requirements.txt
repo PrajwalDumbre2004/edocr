@@ -1,0 +1,17 @@
+pdf2image
+opencv-python
+pandas
+numpy<2.0.0
+validators
+imgaug
+scikit-image
+scikit-learn
+tqdm
+efficientnet == 1.0.0
+essential_generators
+editdistance
+pyclipper
+python-dotenv
+accelerate
+tf-keras
+sentence-transformers
